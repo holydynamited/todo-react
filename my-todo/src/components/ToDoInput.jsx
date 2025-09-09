@@ -27,6 +27,9 @@ export function ToDo() {
 
    
   }
+
+ 
+
   return (
     <>
       <div className="todo-container">
@@ -43,7 +46,7 @@ export function ToDo() {
       </div>
 
       <div className='task-list'>
-       <ShowTasks taskList={taskList}/>
+       <ShowTasks taskList={taskList} setTaskList={setTaskList}/>
 
       </div>
     </>
